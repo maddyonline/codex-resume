@@ -21,10 +21,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/REPLACE_ME/codex-resume"
-Repository = "https://github.com/REPLACE_ME/codex-resume"
-Issues = "https://github.com/REPLACE_ME/codex-resume/issues"
+Homepage = "https://github.com/maddyonline/codex-resume"
+Repository = "https://github.com/maddyonline/codex-resume"
+Issues = "https://github.com/maddyonline/codex-resume/issues"
 
 [project.scripts]
 codex-resume = "codex_resume.cli:main"
-

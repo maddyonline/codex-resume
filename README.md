@@ -14,10 +14,10 @@ Local path:
 uv tool install -e .
 ```
 
-From Git (after you publish):
+From Git:
 
 ```
-uv tool install git+https://github.com/REPLACE_ME/codex-resume
+uv tool install git+https://github.com/maddyonline/codex-resume
 ```
 
 ## Usage
@@ -50,4 +50,3 @@ MIT
 
 ## Contributing
 See CONTRIBUTING.md.
-
