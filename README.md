@@ -45,6 +45,25 @@ Environment:
 - Python 3.8+
 - `codex` CLI installed and on PATH
 
+## Why resume? (Example)
+When you run `codex-resume`, it continues your last interactive session. That means short follow‑ups work without restating context.
+
+```
+$ codex-resume "what is 7+5?"
+...
+session id: 11111111-2222-3333-4444-555555555555
+...
+12
+
+$ codex-resume "add 5 to that"
+...
+session id: 11111111-2222-3333-4444-555555555555  # same session
+...
+17
+```
+
+The second command understands "that" refers to the previous result because it’s the same conversation. This works for code edits, shell tasks, or research sessions too—ask incremental questions and keep going.
+
 ## License
 MIT
 
