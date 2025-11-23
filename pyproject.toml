@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codex-resume"
+version = "0.1.0"
+description = "Tiny CLI wrapper to resume your last Codex session and send a prompt"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "Maddy" }
+]
+keywords = ["codex", "cli", "resume", "automation"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/REPLACE_ME/codex-resume"
+Repository = "https://github.com/REPLACE_ME/codex-resume"
+Issues = "https://github.com/REPLACE_ME/codex-resume/issues"
+
+[project.scripts]
+codex-resume = "codex_resume.cli:main"
+
